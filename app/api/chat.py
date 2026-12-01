@@ -6,7 +6,6 @@ router = APIRouter(
     prefix="/chat",
     tags=["Chat"]
 )
-
 #Define message structure
 class ChatRequest(BaseModel):
         message: str

@@ -1,11 +1,13 @@
 from fastapi import APIRouter
 from httpcore2 import request
 from pydantic import BaseModel
+
 #Create support router
 router = APIRouter(
     prefix="/support",  
     tags=["Technical Support"]
 )
+
 #Define support request structure
 class SupportRequest(BaseModel):
     customer_name: str
