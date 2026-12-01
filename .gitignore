@@ -1,0 +1,17 @@
+#Python cache
+__pycache__/
+**/__pycache__/
+pycache/
+**/pycache/
+*.pyc
+*.pyo
+.pyd
+venv/
+.venv/
+.env
+.env.*
+#IDE
+.vscode/
+.idea/
+#Test cache
+.pytest_cache/
