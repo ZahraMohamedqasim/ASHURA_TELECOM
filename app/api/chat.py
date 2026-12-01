@@ -1,10 +1,12 @@
 from fastapi import APIRouter
 from pydantic import BaseModel
+
 #Create chat router
 router = APIRouter(
     prefix="/chat",
     tags=["Chat"]
 )
+
 #Define message structure
 class ChatRequest(BaseModel):
         message: str
