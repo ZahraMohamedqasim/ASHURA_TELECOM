@@ -1,18 +1,21 @@
 from fastapi import APIRouter
 from pydantic import BaseModel
 
-#Create chat router
+from app.services.conversation_services import get_response
+
 router = APIRouter(
     prefix="/chat",
     tags=["Chat"]
 )
-#Define message structure
+
 class ChatRequest(BaseModel):
-        message: str
-#Chat endpoint
+    message: str
+
 @router.post("/")
 def chat(request: ChatRequest):
+    response = get_response(request.message)
+
     return {
         "user_message": request.message,
-        "response": "Welcome to Ashura Telecom! How can I help you?"
+        "response": response
 }
